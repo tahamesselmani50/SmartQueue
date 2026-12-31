@@ -1,0 +1,20 @@
+# Environnement Python et caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Réglages propres à la machine
+.vscode/
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Vidéos et poids téléchargés
+/dataset/**/*.mp4
+/dataset/**/*.avi
+*.pt
+
+# Résultats et images extraites des vidéos
+/outputs/
+/evaluation/**/images/

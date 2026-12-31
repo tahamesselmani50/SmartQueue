@@ -1,0 +1,20 @@
+﻿début_s;fin_s_exclue;minimum;maximum;observation
+0.00;0.80;5;5;Cinq personnes dans le couloir, dont le voyageur aux lunettes au premier plan.
+0.80;1.16;4;5;Le voyageur au premier plan sort vers la droite. Pieds hors cadre.
+1.16;4.36;4;4;Le voyageur au premier plan a quitté le couloir.
+4.36;5.48;3;4;Départ de la voyageuse au cardigan. Pieds coupés par le bord de l’image.
+5.48;11.24;3;3;Pull orange, haut vert rayé et casquette.
+11.24;12.16;2;3;Départ de la personne au pull orange. Franchissement partiellement hors cadre.
+12.16;13.80;2;2;Haut vert rayé et casquette.
+13.80;14.92;2;3;La jeune voyageuse rejoint l’arrière. Passage partiellement masqué.
+14.92;16.00;3;3;Haut vert rayé, casquette et jeune voyageuse.
+16.00;17.76;3;4;La voyageuse en blanc rejoint la file pendant que le voyageur en vert part vers le premier plan.
+17.76;20.96;3;3;Casquette, jeune voyageuse et voyageuse en blanc.
+20.96;22.64;2;3;Départ du voyageur à casquette. Franchissement hors cadre.
+22.64;27.16;2;2;Jeune voyageuse et voyageuse en blanc.
+27.16;28.28;2;3;La voyageuse en gris intègre la file après le dépôt des bagages.
+28.28;29.48;3;3;Jeune voyageuse, voyageuse en blanc et voyageuse en gris.
+29.48;30.36;2;3;La jeune voyageuse quitte la file vers le premier plan.
+30.36;31.48;2;2;Voyageuses en blanc et en gris.
+31.48;32.00;2;3;La voyageuse en orange rejoint l’arrière de la file.
+32.00;32.60;3;3;Voyageuses en blanc, en gris et en orange.

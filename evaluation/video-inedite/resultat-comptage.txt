@@ -1,0 +1,7 @@
+Image  155 | manuel 2 | auto 3 | erreur 1
+Image  465 | manuel 2 | auto 2 | erreur 0
+Image 1085 | manuel 2 | auto 2 | erreur 0
+Image 1395 | manuel 1 | auto 1 | erreur 0
+Image 1705 | manuel 0 | auto 1 | erreur 1
+Images comparées : 5 | Incertaines exclues : 1
+MAE : 0.40 personne(s) par image

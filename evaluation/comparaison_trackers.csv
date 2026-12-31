@@ -1,0 +1,5 @@
+﻿video,tracker,images,temps_secondes,fps,mae_comptage,images_comparees,images_exclues
+aeroport,bytetrack,815,"51,99","15,68","0,50",2,4
+aeroport,botsort,815,"38,3","21,28","0,00",2,4
+cafeteria,bytetrack,734,"27,74","26,46","0,50",4,2
+cafeteria,botsort,734,"49,81","14,74","0,50",4,2

@@ -1,0 +1,7 @@
+{
+  "moderate_people": 3,
+  "high_people": 5,
+  "moderate_wait_seconds": 60,
+  "high_wait_seconds": 120,
+  "recommend_after_seconds": 3
+}

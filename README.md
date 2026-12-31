@@ -28,7 +28,7 @@ L’attente totale est renseignée lorsque l’arrivée dans la file et le débu
 
 ### Analyse en ligne de commande
 
-Exemple avec la vidéo d’aéroport enregistrée localement à l’emplacement indiqué dans l’[inventaire des données](dataset/README.md).
+Exemple avec la vidéo d’aéroport incluse dans le dépôt. Consulte l’[inventaire des données](dataset/README.md) pour les autres vidéos.
 
 ```powershell
 .\.venv\Scripts\python.exe -m src.video_processor `
@@ -64,7 +64,7 @@ Ces mesures proviennent d’un [essai comparatif sur CPU](evaluation/comparaison
 | `src/` | Traitement vidéo, détection, suivi, zones, événements et statistiques |
 | `config/` | Seuils d’alerte et configurations de zones |
 | `evaluation/` | Scripts de validation, annotations de comptage et résultats chiffrés |
-| [`dataset/README.md`](dataset/README.md) | Inventaire et provenance des vidéos locales |
+| [`dataset/README.md`](dataset/README.md) | Inventaire et provenance des vidéos |
 | [`docs/cadrage-etude.md`](docs/cadrage-etude.md) | Cadrage initial, comparaison des méthodes et références |
 
-Les vidéos, les images extraites, les poids du modèle, l’environnement virtuel et les sorties générées sont conservés en local. Pour tester un nouveau clonage, utilise une vidéo à laquelle tu as accès et crée ses zones dans Streamlit.
+Les quatre vidéos d’exemple sont incluses dans `dataset/` et apparaissent dans Streamlit après clonage. Les originaux audio, les autres vidéos, les images extraites, les poids du modèle, l’environnement virtuel et les sorties générées sont conservés en local.

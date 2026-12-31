@@ -67,4 +67,4 @@ Ces mesures proviennent d’un [essai comparatif sur CPU](evaluation/comparaison
 | [`dataset/README.md`](dataset/README.md) | Inventaire et provenance des vidéos |
 | [`docs/cadrage-etude.md`](docs/cadrage-etude.md) | Cadrage initial, comparaison des méthodes et références |
 
-Les quatre vidéos d’exemple sont incluses dans `dataset/` et apparaissent dans Streamlit après clonage. Les originaux audio, les autres vidéos, les images extraites, les poids du modèle, l’environnement virtuel et les sorties générées sont conservés en local.
+Les vidéos de l’aéroport et de la cafétéria filmée par le binôme sont incluses dans `dataset/` et apparaissent dans Streamlit après clonage. Les originaux audio, les autres vidéos, les images extraites, les poids du modèle, l’environnement virtuel et les sorties générées sont conservés en local.

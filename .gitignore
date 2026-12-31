@@ -10,13 +10,11 @@ __pycache__/
 .env
 .env.*
 
-# Vidéos locales, avec les quatre exemples distribués avec le projet
+# Vidéos locales, avec les deux exemples distribués avec le projet
 /dataset/**/*.mp4
 /dataset/**/*.avi
 !/dataset/development/queue-management-demo.mp4
 !/dataset/generalization/file-cafeteria-inedite.mp4
-!/dataset/generalization/file-cafeteria-seq26.mp4
-!/dataset/negative/Manufacturing.mp4
 *.pt
 
 # Résultats et images extraites des vidéos

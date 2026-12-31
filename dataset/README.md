@@ -25,7 +25,7 @@ Les durées indicatives correspondent au nombre d'images divisé par la cadence 
 
 La première cafétéria a été assemblée à partir d’images à une cadence de 25 images/s. Cette cadence sert à la lecture et aux essais de comptage. Le temps d’attente réel n’a pas été validé sur cette séquence. La vidéo inédite est une prise continue filmée dans une cafétéria, avec la porte, le couloir d’attente et le comptoir visibles.
 
-Le dépôt fournit ces trois vidéos et `negative/Manufacturing.mp4`. Elles sont distribuées sans bande-son. La piste vidéo des fichiers `file-cafeteria-inedite.mp4` et `Manufacturing.mp4` est identique à celle des fichiers de travail. Les images extraites et les sorties annotées restent locales. Tu peux aussi importer une autre vidéo et tracer ses zones dans Streamlit.
+Le dépôt fournit `development/queue-management-demo.mp4` et `generalization/file-cafeteria-inedite.mp4`, toutes deux sans bande-son. Les autres vidéos de l’inventaire servent de référence aux essais précédents et restent locales. Tu peux aussi importer une autre vidéo et tracer ses zones dans Streamlit.
 
 ## Provenance et conditions de collecte
 
